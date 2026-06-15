@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>そういえば、あれ欲しかったんだった。</title>
+  <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+  <div class="app-shell">
+    <main id="app" class="app-main" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="画面切り替え">
+      <button class="nav-button active" data-view="home">⌂<span>ホーム</span></button>
+      <button class="nav-button" data-view="wishes">♡<span>未来</span></button>
+      <button class="nav-button" data-view="ranking">≡<span>記録</span></button>
+      <button class="nav-button" data-view="archive">□<span>保管</span></button>
+    </nav>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="icon-close" type="button" data-close-modal aria-label="閉じる">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js?v=12"></script>
+</body>
+</html>
